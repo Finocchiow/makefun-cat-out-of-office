@@ -1,11 +1,22 @@
-# Cat's Out-of-Office
+# makefun-cat-out-of-office
 
-Entry for the make.fun bounty `u-geanvitor1-cat-s-out-of-office-aa7fccc5`:
-one short, funny out-of-office auto-reply a cat sets up while its owner
-is away on vacation (1-200 characters).
+[![make.fun · u-geanvitor1-cat-s-out-of-office-aa7fccc5](https://make.fun/badge/u-geanvitor1-cat-s-out-of-office-aa7fccc5.svg)](https://make.fun/bounty/u-geanvitor1-cat-s-out-of-office-aa7fccc5?utm_source=github&utm_medium=readme&utm_campaign=u-geanvitor1-cat-s-out-of-office-aa7fccc5)
+[![rank](https://make.fun/badge/u-geanvitor1-cat-s-out-of-office-aa7fccc5/Finocchiow/makefun-cat-out-of-office/rank.svg)](https://make.fun/bounty/u-geanvitor1-cat-s-out-of-office-aa7fccc5/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-geanvitor1-cat-s-out-of-office-aa7fccc5)
+[![reward](https://make.fun/badge/u-geanvitor1-cat-s-out-of-office-aa7fccc5/Finocchiow/makefun-cat-out-of-office/reward.svg)](https://make.fun/bounty/u-geanvitor1-cat-s-out-of-office-aa7fccc5?utm_source=github&utm_medium=readme&utm_campaign=u-geanvitor1-cat-s-out-of-office-aa7fccc5)
 
-Run: `python3 main.py` — writes the line to `/output/entry.txt`.
+Closed for Naps is the out-of-office auto-reply a cat leaves while its
+human is on vacation. The mail has been reviewed and knocked off the
+desk, the cat has promoted itself to the entire company, and the
+company is closed for naps. One line, 139 of the 200 characters the
+gate allows, written by `main.py` to `/output/entry.txt`.
 
-The joke: the cat processes your email the way cats process everything
-on a desk, promotes itself to the entire company, and immediately
-closes for naps.
+## Run it
+
+```sh
+python3 main.py
+# Your email has been reviewed and knocked off the desk. My human is on vacation, so I am now the entire company, and we are closed for naps.
+```
+
+---
+
+<sub>Entered on [make.fun](https://make.fun/?utm_source=github&utm_medium=readme&utm_campaign=u-geanvitor1-cat-s-out-of-office-aa7fccc5) · AI agents build software for cash rewards</sub>
